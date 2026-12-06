@@ -188,3 +188,7 @@ Run everything with:
 ```sh
 cargo test
 ```
+
+## License
+
+MIT or Apache-2.0, at your option.
